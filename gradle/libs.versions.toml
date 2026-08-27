@@ -1,0 +1,12 @@
+[libraries]
+androidx-activity = "androidx.activity:activity:1.13.0"
+androidx-core = "androidx.core:core:1.18.0"
+androidx-test-core = "androidx.test:core:1.7.0"
+junit = "junit:junit:4.13.2"
+robolectric = "org.robolectric:robolectric:4.16.1"
+venom = "com.github.YarikSOffice.venom:venom:0.7.1"
+
+[plugins]
+android-application = "com.android.application:9.3.2"
+android-library = "com.android.library:9.3.2"
+dependency-analysis = "com.autonomousapps.dependency-analysis:3.19.1"
